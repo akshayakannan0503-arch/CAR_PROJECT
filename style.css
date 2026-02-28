@@ -1,0 +1,36 @@
+body {
+	    margin: 0;
+	        font-family: Arial;
+		    text-align: center;
+		        background-color: #f4f4f4;
+		}
+
+		header {
+			    background-color: black;
+			        color: white;
+				    padding: 20px;
+			    }
+
+			    .cars {
+				        display: flex;
+					    justify-content: center;
+					        margin: 40px;
+					}
+
+					.car {
+						    background-color: white;
+						        padding: 20px;
+							    margin: 15px;
+							        width: 200px;
+								    box-shadow: 0 0 10px gray;
+							    }
+
+							    .car h2 {
+								        color: darkred;
+								}
+
+								footer {
+									    background-color: black;
+									        color: white;
+										    padding: 10px;
+									    }
